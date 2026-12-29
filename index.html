@@ -23,7 +23,7 @@ window.wasmBindings = bindings;
 let wasm;
 try {
 
-    wasm = await init({ module_or_path: './tile-art-web-e093f52af4227baf_bg.wasm' });
+    wasm = await init({ module_or_path: './tile-art-web-2100cb84d6b213a4_bg.wasm' });
 } catch (error) {
     dispatchEvent(new CustomEvent("TrunkApplicationStartupFailed", {detail: {error}}));
     throw error;
@@ -33,6 +33,6 @@ try {
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-<link rel="modulepreload" href="./tile-art-web-3819c3d0e01ec118.js" crossorigin="anonymous" integrity="sha384-9j5bmrf1raLOWMIOn2QfG/KPsKvC72iR3chCNUFLvdMmyZ7J3dYRs6+NrmaGFhto"><link rel="preload" href="./tile-art-web-e093f52af4227baf_bg.wasm" crossorigin="anonymous" integrity="sha384-iAtNfslGpYuHm4w3yGkTp4QhLwxv/Me0qFYwiFUcEcdPKtND0z4OD5mQamFMsnU+" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./tile-art-web-3819c3d0e01ec118.js" crossorigin="anonymous" integrity="sha384-9j5bmrf1raLOWMIOn2QfG/KPsKvC72iR3chCNUFLvdMmyZ7J3dYRs6+NrmaGFhto"><link rel="preload" href="./tile-art-web-2100cb84d6b213a4_bg.wasm" crossorigin="anonymous" integrity="sha384-VUvWZiuPB0QRXLUsDlUXgectf419p2i2fHKiYkpINZBMymtlL/QxMnKuxVuziOn+" as="fetch" type="application/wasm"></head>
 <body></body>
 </html>
