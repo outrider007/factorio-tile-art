@@ -1,0 +1,7 @@
+/target/
+/dist/
+# test images and game data dumps of other people: never committed
+/local/
+*-dump.json
+.claude/
+__pycache__/

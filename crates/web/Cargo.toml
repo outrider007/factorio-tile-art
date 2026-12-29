@@ -1,0 +1,33 @@
+[package]
+name = "tile-art-web"
+description = "The web page of factorio-tile-art"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+base64 = "0.22"
+console_error_panic_hook = "0.1"
+js-sys = "0.3"
+leptos = { version = "0.8.23", features = ["csr"] }
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1"
+tile-art-core = { path = "../core" }
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+
+[dependencies.web-sys]
+version = "0.3"
+features = [
+  "AddEventListenerOptions", "Blob", "BlobPropertyBag", "Cache", "CacheStorage", "CanvasRenderingContext2d", "Clipboard",
+  "ClipboardEvent", "ClipboardItem", "CssStyleDeclaration", "DataTransfer", "DedicatedWorkerGlobalScope", "Document",
+  "DomRect", "DragEvent", "Element", "Event", "EventTarget", "File", "FileList", "FileReader", "HtmlAnchorElement",
+  "HtmlCanvasElement", "HtmlDocument", "HtmlElement", "HtmlInputElement", "HtmlSelectElement", "HtmlLinkElement", "HtmlTextAreaElement", "ImageData",
+  "KeyboardEvent", "Location", "MediaQueryList", "MessageEvent", "Navigator", "PointerEvent", "Performance", "ResizeObserver", "Response", "ServiceWorkerContainer",
+  "Storage", "ToggleEvent", "Url", "WheelEvent", "Window", "Worker", "WorkerOptions", "WorkerType",
+]
+
+[lints]
+workspace = true

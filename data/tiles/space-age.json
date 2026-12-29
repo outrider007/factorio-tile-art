@@ -1,0 +1,9 @@
+[
+  {"name":"artificial-jellynut-soil","item":"artificial-jellynut-soil","color":[204,6,183],"source":"space-age","ground":false},
+  {"name":"artificial-yumako-soil","item":"artificial-yumako-soil","color":[204,183,6],"source":"space-age","ground":false},
+  {"name":"foundation","item":"foundation","color":[57,39,26],"source":"space-age","ground":false,"look":[111,114,117]},
+  {"name":"ice-platform","item":"ice-platform","color":[95,122,156],"source":"space-age","ground":false,"look":[181,205,219]},
+  {"name":"overgrowth-jellynut-soil","item":"overgrowth-jellynut-soil","color":[204,6,183],"source":"space-age","ground":false},
+  {"name":"overgrowth-yumako-soil","item":"overgrowth-yumako-soil","color":[204,183,6],"source":"space-age","ground":false},
+  {"name":"space-platform-foundation","item":"space-platform-foundation","color":[63,61,59],"source":"space-age","ground":false,"look":[116,114,109]}
+]

@@ -1,0 +1,10 @@
+[
+  {"name":"concrete","item":"concrete","color":[63,61,59],"source":"base","ground":true,"look":[133,131,125]},
+  {"name":"hazard-concrete-left","item":"hazard-concrete","color":[176,142,39],"source":"base","ground":true,"look":[176,146,58]},
+  {"name":"hazard-concrete-right","item":"hazard-concrete","color":[176,142,39],"source":"base","ground":true,"look":[176,146,58]},
+  {"name":"landfill","item":"landfill","color":[57,39,26],"source":"base","ground":false,"look":[106,84,58]},
+  {"name":"refined-concrete","item":"refined-concrete","color":[49,48,45],"source":"base","ground":true,"look":[119,117,111]},
+  {"name":"refined-hazard-concrete-left","item":"refined-hazard-concrete","color":[116,94,26],"source":"base","ground":true,"look":[163,135,58]},
+  {"name":"refined-hazard-concrete-right","item":"refined-hazard-concrete","color":[116,94,26],"source":"base","ground":true,"look":[163,135,58]},
+  {"name":"stone-path","item":"stone-brick","color":[86,82,74],"source":"base","ground":true,"look":[141,131,109]}
+]

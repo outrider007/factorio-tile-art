@@ -1,0 +1,3 @@
+# SIMD makes the conversion faster; every browser of the last years has it
+[target.wasm32-unknown-unknown]
+rustflags = ["-C", "target-feature=+simd128"]

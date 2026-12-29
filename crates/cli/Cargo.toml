@@ -1,0 +1,15 @@
+[package]
+name = "tile-art"
+description = "Command line of factorio-tile-art, for development and tests"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
+serde_json = "1"
+tile-art-core = { path = "../core" }
+
+[lints]
+workspace = true

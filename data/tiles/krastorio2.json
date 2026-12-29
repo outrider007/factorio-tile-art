@@ -1,0 +1,4 @@
+[
+  {"name":"kr-black-reinforced-plate","item":"kr-black-reinforced-plate","color":[40,40,40],"source":"Krastorio2","ground":true,"look":[61,61,64]},
+  {"name":"kr-white-reinforced-plate","item":"kr-white-reinforced-plate","color":[110,110,110],"source":"Krastorio2","ground":true,"look":[189,189,191]}
+]

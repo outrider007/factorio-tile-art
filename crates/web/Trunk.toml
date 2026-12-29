@@ -1,0 +1,7 @@
+[build]
+# relative addresses, so that the page works in any folder of a server
+public_url = "./"
+dist = "../../dist"
+
+[serve]
+port = 8080
