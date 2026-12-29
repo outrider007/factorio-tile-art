@@ -19,6 +19,8 @@ pub fn all() -> Vec<Preset> {
     let local = |radius, offset| Threshold::Local { radius, offset };
     let colors = |count| Some(Colors { count, ..Colors::default() });
     let photo = Tone { contrast: 0.15, sharpen: 0.5, ..Tone::default() };
+    // noses of ships in top views mostly point to the side
+    let mirror = || Symmetry { axis: Axis::Horizontal, source: Half::First, center: None };
     let make = |id, name_en, name_cs, params| Preset { id, name_en, name_cs, params };
     vec![
         make(
@@ -52,6 +54,17 @@ pub fn all() -> Vec<Preset> {
                 size: width(150),
                 fill: fill(What::Light, Threshold::Auto),
                 cleanup: Cleanup { specks: 2, holes: 1, ..Cleanup::default() },
+                ..Params::default()
+            },
+        ),
+        make(
+            "logo-cutout",
+            "Logo cut out",
+            "Vyříznuté logo",
+            Params {
+                size: Size { trim: false, ..width(150) },
+                fill: fill(What::Light, Threshold::Auto),
+                cleanup: Cleanup { specks: 4, holes: 2, ..Cleanup::default() },
                 ..Params::default()
             },
         ),
@@ -105,6 +118,44 @@ pub fn all() -> Vec<Preset> {
             },
         ),
         make(
+            "ship-mirror",
+            "Symmetrical ship",
+            "Souměrná loď",
+            Params {
+                background: removed(true),
+                size: width(250),
+                tone: Tone { gamma: 2.0, ..Tone::default() },
+                fill: Fill { rim: 2, ..fill(What::Light, local(5, 0.08)) },
+                cleanup: Cleanup { symmetry: mirror(), specks: 3, holes: 1, ..Cleanup::default() },
+                ..Params::default()
+            },
+        ),
+        make(
+            "ship-lines",
+            "Ship, lines only",
+            "Loď, jen čáry",
+            Params {
+                background: removed(true),
+                size: width(250),
+                tone: Tone { sharpen: 0.5, ..Tone::default() },
+                fill: Fill { rim: 2, ..fill(What::Dark, local(4, 0.05)) },
+                cleanup: Cleanup { specks: 8, ..Cleanup::default() },
+                ..Params::default()
+            },
+        ),
+        make(
+            "ship-floor",
+            "Ship to build on",
+            "Loď na stavění",
+            Params {
+                background: removed(true),
+                size: width(200),
+                fill: fill(What::Silhouette, Threshold::Auto),
+                cleanup: Cleanup { holes: 200, smooth: 2, min_thickness: 4, connect: 4, ..Cleanup::default() },
+                ..Params::default()
+            },
+        ),
+        make(
             "drawing",
             "Technical drawing",
             "Technický výkres",
@@ -149,6 +200,17 @@ pub fn all() -> Vec<Preset> {
             },
         ),
         make(
+            "photo-pattern",
+            "Photo as a pattern",
+            "Fotka se vzorem",
+            Params {
+                size: width(200),
+                tone: photo.clone(),
+                fill: Fill { dither: Dither::Bayer4, ..fill(What::Dark, Threshold::Fixed(0.5)) },
+                ..Params::default()
+            },
+        ),
+        make(
             "poster",
             "Photo as a poster",
             "Fotka jako plakát",
@@ -181,6 +243,30 @@ pub fn all() -> Vec<Preset> {
                 size: width(250),
                 cleanup: Cleanup { specks: 3, holes: 1, ..Cleanup::default() },
                 colors: colors(8),
+                ..Params::default()
+            },
+        ),
+        make(
+            "color-mirror",
+            "Symmetrical ship in colors",
+            "Souměrná loď v barvách",
+            Params {
+                background: removed(true),
+                size: width(250),
+                cleanup: Cleanup { symmetry: mirror(), specks: 3, holes: 1, ..Cleanup::default() },
+                colors: colors(8),
+                ..Params::default()
+            },
+        ),
+        make(
+            "color-icon",
+            "Small icon in colors",
+            "Malá barevná ikona",
+            Params {
+                background: removed(false),
+                size: width(64),
+                cleanup: Cleanup { specks: 4, holes: 2, ..Cleanup::default() },
+                colors: colors(6),
                 ..Params::default()
             },
         ),

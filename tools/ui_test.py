@@ -171,6 +171,7 @@ def example(name):
 def drawing(url):
     p = App(url, 'drawing')
     start = p.count()
+    p.ok('names of presets fit on two lines', p.js("document.getElementById('presets').offsetHeight") <= 128)
     p.ok('the copied blueprint has all tiles', sum(p.used().values()) == start)
     p.for_game('drawing')
     p('Browser.grantPermissions', permissions=['clipboardReadWrite', 'clipboardSanitizedWrite'])

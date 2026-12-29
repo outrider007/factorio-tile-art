@@ -4,8 +4,7 @@
 
 Udělá z obrázku plán (blueprint) do Factoria složený z dlaždic. Hlavně pro loga a vesmírné lodě shora.
 
-Je to webová stránka, která běží v prohlížeči, a obrázky se nikam neposílají. Veřejnou adresu zatím nemá, takže si ji
-[sestavíš dvěma příkazy](#vlastní-sestavení).
+**Otevři: https://outrider007.github.io/factorio-tile-art/** Běží v prohlížeči, nic se neinstaluje a obrázky se nikam neposílají.
 
 ![Stránka: loď z modrého, bílého, šedého a černého betonu, vlevo nástroje na kreslení, dole předvolby, vpravo nastavení](docs/page.png)
 

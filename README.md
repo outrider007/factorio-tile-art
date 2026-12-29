@@ -4,8 +4,8 @@
 
 Turns a picture into a Factorio blueprint made of floor tiles. Made mainly for logos and top views of spaceships.
 
-It is a web page that runs in your browser, pictures are never uploaded. It has no public address yet, so for now you
-[build it yourself](#build-it-yourself) with two commands.
+**Open it: https://outrider007.github.io/factorio-tile-art/** It runs in your browser, there is nothing to install and pictures are never
+uploaded.
 
 ![The page: a ship made of blue, white, gray and black concrete, drawing tools on the left, presets below, settings on the right](docs/page.png)
 
