@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Factorio tile art</title>
+<meta name="description" content="Turns a picture into a Factorio blueprint made of floor tiles. Runs in the browser, pictures are never uploaded.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#30302f">
+<!-- nothing can be sent out: the page may only talk to the server it came from -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; connect-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="app.webmanifest">
+
+<link rel="stylesheet" href="./style-7f76ec1adf1db6c0.css" integrity="sha384-MYg07SJZFg9PZ+OxAOVdqHHaH1VGgHCZLnu7SdJHOBsQQxDot6jQjhcPN6gVsqsw"/>
+
+
+<script type="module">
+import init, * as bindings from './tile-art-web-3819c3d0e01ec118.js';
+
+window.wasmBindings = bindings;
+
+let wasm;
+try {
+
+    wasm = await init({ module_or_path: './tile-art-web-e093f52af4227baf_bg.wasm' });
+} catch (error) {
+    dispatchEvent(new CustomEvent("TrunkApplicationStartupFailed", {detail: {error}}));
+    throw error;
+}
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+<link rel="modulepreload" href="./tile-art-web-3819c3d0e01ec118.js" crossorigin="anonymous" integrity="sha384-9j5bmrf1raLOWMIOn2QfG/KPsKvC72iR3chCNUFLvdMmyZ7J3dYRs6+NrmaGFhto"><link rel="preload" href="./tile-art-web-e093f52af4227baf_bg.wasm" crossorigin="anonymous" integrity="sha384-iAtNfslGpYuHm4w3yGkTp4QhLwxv/Me0qFYwiFUcEcdPKtND0z4OD5mQamFMsnU+" as="fetch" type="application/wasm"></head>
+<body></body>
+</html>
